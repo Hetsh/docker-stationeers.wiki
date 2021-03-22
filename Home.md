@@ -2,5 +2,6 @@
 The intentions of this wiki is to showcase some further configuration options.
 
 ## Table of Contents
-* [Adding a password](https://github.com/Hetsh/docker-stationeers/wiki/Password)
-* [Additional parameters](https://github.com/Hetsh/docker-stationeers/wiki/SERVER_OPTS)
+* [XML-File Modding](https://github.com/Hetsh/docker-stationeers/wiki/Modding)
+* [Password Protection](https://github.com/Hetsh/docker-stationeers/wiki/Password)
+* [Additional Parameters](https://github.com/Hetsh/docker-stationeers/wiki/SERVER_OPTS)
