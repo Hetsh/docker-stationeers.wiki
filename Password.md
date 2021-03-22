@@ -5,7 +5,7 @@ A password can be added to the configuration file `default.ini`:
 PASSWORD=<your_password>
 ...
 ```
-Or via SERVER_OPTS environment variable on the CLI:
+Or via [SERVER_OPTS](https://github.com/Hetsh/docker-stationeers/wiki/SERVER_OPTS) environment variable on the CLI:
 ```
-docker run --env SERVER_OPTS="-password='<your_pasword>'"
+docker run --env SERVER_OPTS="-password=<your_pasword>" ...
 ```
